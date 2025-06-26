@@ -1,25 +1,25 @@
 <div><img src="https://github.com/user-attachments/assets/5b90d319-f559-4d56-a0db-c9275e75bb88" alt="imageAlt"></div>
 
 # Description
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+Achieving a balance between performance and particle quantity is a significant challenge when rendering a particle simulation in Unity. Particle simulations are thereby often kept in small quantities, rendered in 2d, or utilize efficient native performance techniques such as instancing combined with compute shaders. Unity DOTS (Data-Oriented Technology Stack),
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-### Paragraph
+### Technical Research
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum:
+The experimentation environment was created 
 
-* Lorem ipsum
-* Lorem ipsum
-* Lorem ipsum
-* Lorem ipsum
+* [FIRST SOURCE]
+* [SECOND SOURCE]
+* [THIRD SOURCE]
+* [FOURTH SOURCE]
 
-### Evaluation proposal
+### Evaluation Proposal
 Compare the performance between native Unity rendering techniques and Unity DOTS for rendering a particle simulation involving extremely large quantities of particles.
 
 ### Relevance
-When DOTS was announced and released in [DATE], it was still in its early and experimental stage. At that time, it was promising, but not yet fully complete or without issues. It has received many updates over the last few years and reached a production-ready state in [DATE], releasing DOTS version 1.0. Along with this release, they replaced their official graphics solution from Hybrid Renderer to Entity Graphics, claiming to significantly improve performance.
+When DOTS was announced and released in [DATE], it was still in its early and experimental stage. At that time, it was promising, but not yet fully complete or without issues. It has received many updates over the last few years and reached a production-ready state in [DATE], releasing DOTS version 1.0. Along with this release, they replaced their official graphics solution from Hybrid Renderer to Entity Graphics, claiming to significantly improve performance. These updates are good reasons for a deep investigation.
 
 * [FIRST SOURCE]
 * [SECOND SOURCE]
@@ -27,10 +27,15 @@ When DOTS was announced and released in [DATE], it was still in its early and ex
 # Test Setup
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
 * Lorem ipsum
 * Lorem ipsum
 * Lorem ipsum
-* Lorem ipsum
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
 ### Paragraph
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
