@@ -19,9 +19,10 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 Compare the performance between native Unity rendering techniques and Unity DOTS for rendering a particle simulation involving extremely large quantities of particles.
 
 ### Relevance
-When DOTS was announced and released in [DATE], it was still in its early and experimental stage. At that time it was promising, but not yet fully complete or without issues. It has received many updates over the last few years, but 
+When DOTS was announced and released in [DATE], it was still in its early and experimental stage. At that time, it was promising, but not yet fully complete or without issues. It has received many updates over the last few years and reached a production-ready state in [DATE], releasing DOTS version 1.0. Along with this release, they replaced their official graphics solution from Hybrid Renderer to Entity Graphics, claiming to significantly improve performance.
 
-
+* [FIRST SOURCE]
+* [SECOND SOURCE]
 
 # Test Setup
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
