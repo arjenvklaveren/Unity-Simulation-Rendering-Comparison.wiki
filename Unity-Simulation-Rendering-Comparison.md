@@ -44,7 +44,7 @@ The DOTS surface shader is implemented differently compared to the native Unity 
 
 <div><img src="https://github.com/user-attachments/assets/5b90d319-f559-4d56-a0db-c9275e75bb88" alt="imageAlt"></div>
 
-### Data Collection
+### Data Collecting
 Measuring test data was done using a custom script that collects frame data based on the delta time of the application. Once the scene has completely finished compiling, this script records a list of frame data at regular intervals, then calculates the average fps by dividing 1 by the mean delta time. The process was repeated 3 times to debunk inconsistencies. Dedicated library approaches were considered for more detailed results, but this approach seemed the least intrusive on FPS.
 
 # Test Results
