@@ -17,10 +17,10 @@ The experimentation prototypes are created using several tutorials on DOTS and o
 Compare the performance between native Unity rendering techniques and Unity DOTS for rendering a particle simulation involving extremely large quantities of particles.
 
 ### Relevance
-When DOTS was announced and released in [DATE], it was still in its early and experimental stage. At that time, it was promising, but not yet fully complete or without issues. It has received many updates over the last few years and reached a production-ready state in [DATE], releasing DOTS version 1.0. Along with this release, they replaced their official graphics solution from Hybrid Renderer to Entity Graphics, claiming to significantly improve performance. These updates are good reasons for a deep investigation.
+When DOTS was announced and released in 2018, it was still in its early and experimental stage. At that time, it was promising, but not yet fully complete or without issues. It has received many updates over the last few years and reached a production-ready state in June 2023, releasing DOTS version 1.0. Along with this release, they replaced their official graphics solution from Hybrid Renderer to Entity Graphics, claiming to significantly improve performance. These updates are good reasons for a deep investigation.
 
-* [FIRST SOURCE]
-* [SECOND SOURCE]
+* GDCVault - Connecting the DOTS: The Unity Data-Oriented Technology Stack - https://gdcvault.com/browse/gdc-19/play/1026171 
+* LucieGelinas - ECS development status/milestones - https://discussions.unity.com/t/ecs-development-status-milestones-march-2025/1615810
 
 # Test Setup
 The tests are all performed using the following hardware: 
