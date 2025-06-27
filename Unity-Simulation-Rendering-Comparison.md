@@ -64,6 +64,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 # Conclusion
-From these tests, it can be concluded that DOTS is not (yet) a replacement for the instanced rendering techniques in native Unity. While still a significant improvement compared to no rendering techniques at all, simulating and rendering hundreds of thousands, or even millions of particles using DOTS, has too significant an impact on performance, and is unsuitable for these kinds of scenarios. This result comes down to the classic CPU vs GPU trade-off, with DOTS relying more heavily on the CPU instead of the GPU. The severity might be reduced in the future when DOTS is further developed and improved, becoming more reliable.
+From these tests, it can be concluded that DOTS is not (yet) a replacement for the instanced rendering techniques in native Unity. While still a significant improvement compared to no rendering techniques at all, simulating and rendering hundreds of thousands, or even millions of particles using DOTS, has too significant an impact on performance, and is unsuitable for these kinds of scenarios. 
+
+This result comes down to the classic CPU vs GPU trade-off, with DOTS relying more heavily on the CPU instead of the GPU. The severity might be reduced in the future when DOTS is further developed and improved, becoming more reliable.
 
 
