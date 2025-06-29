@@ -61,7 +61,7 @@ This test compares the average FPS of rendering and managing simulation systems,
 
 <div><img src="https://github.com/user-attachments/assets/b62bad81-0262-4ed0-85da-a9c7a0fcc049" alt="imageAlt"></div>
 
-The chart shows results identical to those in the smaller-scale test, with linear performance trends scaling downwards. Instancing still greatly outperforms DOTS, but the trend of its graph is much steeper. Especially when compared to trend of the first test, where it was extremely subtle. Instancing maintains performance between 500 and 100 FPS, whereas DOTS falls between 150 and 15 FPS. Even though DOTS scales better in larger simulations, instancing is able to remain at a stable overal FPS, when hundreds of thousands of particles are involved.
+The chart shows results identical to those in the smaller-scale test, with linear performance trends scaling downwards. Instancing still greatly outperforms DOTS, but the trend of its graph is much steeper. Especially when compared to trend of the first test, where it was extremely subtle. Instancing lays between the 500 and 100 FPS mark, whereas DOTS falls between 150 and 15 FPS. Even though DOTS scales better in larger simulations, instancing is able to remain at a stable overal FPS, when hundreds of thousands of particles are involved.
 
 # Conclusion
 From these tests, it can be concluded that DOTS is not (yet) a replacement for the indirect instanced rendering techniques in native Unity. While still a significant improvement compared to no rendering techniques at all, simulating and rendering hundreds of thousands, or even millions of particles using DOTS, has too significant an impact on performance, and is unsuitable for these kinds of scenarios. 
