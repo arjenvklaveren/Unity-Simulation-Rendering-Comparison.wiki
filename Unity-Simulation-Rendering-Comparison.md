@@ -49,20 +49,19 @@ Measuring test data was done using a custom script that collects frame data base
 
 # Test Results
 
-## 1. Broad simulation performance comparison 
+## 1. Broad simulation performance comparison (smaller-scale) 
 This test compares the average FPS of rendering and managing simulation systems, that contain a relatively low amount of particles (25k->100k). It measures the total average FPS over a period of time, based on the amount of particles in the simulation, scaling up linearly. A smaller particle sample size than usual was chosen to focus on subtle performance differences. Additionally, to further highlight the increased performance of the rendering techniques, a straightforward gameobject-based simulation environment was also included. It uses an indentical simulation structure, but is managed through the default Unity update loop. 
 
 <div><img src="https://github.com/user-attachments/assets/3e7b2409-c6c3-46e1-b697-8c7e915c9cdc" alt="imageAlt"></div>
 
-The chart clearly shows a big contrast between each simulation environment. While DOTS is still a significant improvement to a straighforward gameobject-based approach, it performse less efficient compared to indirect instancing. The trend of each individual graph is linear, subtly sloping down as the amount of particles increases. Instancing is extremely stable, staying around the 500 FPS range, while DOTS ranges from around 300 to 150 FPS.  
-
-The graph shows a clear 
+The chart clearly shows a big contrast between each simulation environment. While DOTS is still a significant improvement to a straighforward gameobject-based approach, it performse less efficient compared to indirect instancing. The trend of each individual graph is linear, subtly sloping down as the amount of particles increases. Instancing is extremely stable, staying around the 500 FPS range, while DOTS ranges from around 300 to 150 FPS. Even though DOTS is quite reliable in smaller-scale simulation environments, instancing greatly outperforms it. 
 
 ## 2. Large-scale simulation performance comparison
-This test compares the average FPS of rendering and managing simulation systems, which contain a high amount of particles (100k->1m). It measures the total average FPS over a period of time, based on the amount of particles in the simulation, scaling up linearly. Unlike the previous test, this test focusses on large-scale simulations to measure extreme workloads, and the effect of big increments. Highlighting straightforward gameobject-based simulation was impossible, but also unnecessary for this test. 
+This test compares the average FPS of rendering and managing simulation systems, which contain a high amount of particles (100k->1m). It measures the total average FPS over a period of time, based on the amount of particles in the simulation, scaling up linearly. Unlike the previous test, this test focusses on large-scale simulations, and the effect of substantial particle increments. Additionally, highlighting straightforward gameobject-based simulation was not feasable for this test, but also not necessary. 
 
 <div><img src="https://github.com/user-attachments/assets/b62bad81-0262-4ed0-85da-a9c7a0fcc049" alt="imageAlt"></div>
 
+The chart shows results identical to those in the smaller-scale test, with linear performance trends scaling downwards. Instancing still greatly outperforms DOTS, but the trend of its graph is much steeper. Especially when compared to trend of the first test, where it was extremely subtle. Instancing maintains performance between 500 and 100 FPS, whereas DOTS falls between 150 and 15 FPS. Even though DOTS scales better in larger simulations, instancing is able to remain at a stable overal FPS, when hundreds of thousands of particles are involved.
 
 # Conclusion
 From these tests, it can be concluded that DOTS is not (yet) a replacement for the indirect instanced rendering techniques in native Unity. While still a significant improvement compared to no rendering techniques at all, simulating and rendering hundreds of thousands, or even millions of particles using DOTS, has too significant an impact on performance, and is unsuitable for these kinds of scenarios. 
