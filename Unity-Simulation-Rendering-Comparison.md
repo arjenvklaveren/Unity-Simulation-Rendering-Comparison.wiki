@@ -1,4 +1,4 @@
-<div><img src="https://github.com/user-attachments/assets/5b90d319-f559-4d56-a0db-c9275e75bb88" alt="imageAlt"></div>
+<div><img src="https://github.com/user-attachments/assets/c01efa05-6e64-4e6f-b055-8ee0b52d3b89" alt="imageAlt"></div>
 
 # Description
 Achieving a balance between performance and particle quantity is a significant challenge when rendering a particle simulation in Unity. Particle simulations are thereby often kept in small amounts, rendered in 2d, or utilize efficient native performance techniques such as instancing, combined with compute shaders. An upcoming framework, Unity DOTS (Data-Oriented Technology Stack), offers an alternative approach to managing and manipulating objects, aimed at scaling processing in a highly performant manner. The framework is a combination of several technologies, including its ECS (Entity Component System), burst compiler, and job system. Understanding and measuring its performance results compared to native Unity approaches can help developers decide whether DOTS is a suitable alternative for large-scale simulations. FPS (Frames Per Second) is the measurement metric.
